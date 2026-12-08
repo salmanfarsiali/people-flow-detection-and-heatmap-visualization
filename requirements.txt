@@ -1,0 +1,8 @@
+ultralytics
+yolov8
+opencv-python
+numpy
+matplotlib
+supervision==0.25.1
+requests
+ipython
